@@ -27,10 +27,10 @@ const Footer = () => {
     <>
       <div className="relative z-50 flex flex-col h-fit bg-surface-primary overflow-hidden flex-wrap-reverse justify-center ">
         <div className={`flex ${isMobile ? 'flex-col' : 'flex-row'} w-full h-full justify-center items-center`}>
-          <iframe className="flex min-w-[400px] h-[370px]" src="/assets/general/FishingAnimation.html"/>
+          <img className='flex min-w-[400px] w-[25%]' src={theme == 'dark' ? '/assets/general/drink_dark.gif' : '/assets/general/drink.gif'}/>
           <div className='flex flex-col items-center'>
             <div className={`flex ${isMobile ? 'flex-col gap-4' : 'flex-wrap gap-20 '} w-fit mx-10 mt-20`}>
-              <span className="flex flex-col font-bold text-2xl text-surface-contrast gap-4">
+              <span className="flex flex-col mplus1 lowercase text-2xl text-surface-contrast gap-4">
                 <Link href={'/about#header'} >
                   <span className="underlineText">
                     ABOUT
@@ -52,7 +52,7 @@ const Footer = () => {
                   </span>
                 </Link>
               </span>
-              <span className="flex flex-col font-bold text-2xl text-surface-contrast gap-4">
+              <span className="flex flex-col lowercase text-2xl text-2xl text-surface-contrast gap-4">
                 <Link href={'/nexus#header'}>
                   <span className="underlineText">
                     NEXUS
@@ -69,7 +69,7 @@ const Footer = () => {
                   </span>
                 </Link>
               </span>
-            <span className="flex flex-col font-bold text-2xl text-surface-contrast gap-4">
+            <span className="flex flex-col lowercase text-2xl text-surface-contrast gap-4">
                 <a className='' target='_blank'  rel="noopener noreferrer" href="https://github.com/YesMyNameIsMe">
                   <span className="underlineText">
                     GITHUB
@@ -87,7 +87,7 @@ const Footer = () => {
                 </div>
               </span>
             </div>
-            <span className={`font-light my-8 text-surface-contrast tinyText`}>
+            <span className={`font-regular my-8 text-surface-contrast tinyText opacity-50`}>
               Everything Designed and Developed With {'<'}3 By Tommy
             </span>
           </div>

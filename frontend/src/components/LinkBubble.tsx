@@ -4,6 +4,7 @@ import Image from 'next/image';
 import { useMobile } from '@/context/mobileContext';
 import { useState, type ReactNode } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
+import { useTheme } from '@/context/themeContext';
 
 interface LinkBubbleProps {
   link?: string;
@@ -19,7 +20,8 @@ const LinkBubble = ({ link, name, image, className, copyable, bg }: LinkBubblePr
   const {isTinyMobile} = useMobile()
   const [isCopied, setIsCopied] = useState(false);
   const textToCopy = name
-
+  const {theme} = useTheme()
+  
   const renderImage = () => {
     if (typeof image === 'string') {
       return <img src={image} alt="image" className="w-8 h-8" />; // Adjust size as needed
@@ -41,7 +43,7 @@ const LinkBubble = ({ link, name, image, className, copyable, bg }: LinkBubblePr
   return (
     <>
       <a 
-        className={`${className} cursor-pointer flex w-fit h-[50px] ${bg? bg : 'bg-darkestBlue'} p-4 gap-2 rounded-full items-center justify-center transition duration-200 hover:scale-110`} 
+        className={`${className} cursor-pointer flex w-fit h-[50px] ${bg ? bg : theme == 'dark' ? 'bg-black' : 'bg-darkestBlue'} p-4 gap-2 rounded-full items-center justify-center transition duration-200 hover:scale-110`} 
         target='_blank' 
         rel="noopener noreferrer" 
         href={link}

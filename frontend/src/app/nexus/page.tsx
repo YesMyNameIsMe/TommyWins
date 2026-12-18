@@ -65,7 +65,7 @@ const NexusPage = () => {
                         ]
 
     return (
-    <div className={`relative flex flex-col min-w-full h-full ${theme=='dark' ? "bg-[#232323]" : "bg-surface-primary"}`}>
+    <div className={`relative flex flex-col min-w-full h-full bg-surface-primary`}>
 
         <div id="header" className="relative flex flex-col h-full w-full items-center overflow-hidden">
           {/*============================== TITLE ==============================*/}

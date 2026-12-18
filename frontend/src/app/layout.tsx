@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Open_Sans, Titan_One, Varela_Round, Bitcount_Prop_Single, Racing_Sans_One, DM_Sans, Titillium_Web } from "next/font/google";
+import { Open_Sans, Titan_One, Varela_Round, Bitcount_Prop_Single, Racing_Sans_One, DM_Sans, Titillium_Web, M_PLUS_1 } from "next/font/google";
 import { Inter } from "next/font/google";
 import NavBar from "@/components/NavBar";
 import Footer from "@/components/Footer";
@@ -62,6 +62,12 @@ const varelaRound = Varela_Round({
   display: 'swap',
 })
 
+const mplus1 = M_PLUS_1({
+  weight: ['400'],
+  variable: '--font-mplus1',
+  subsets: ["latin"],
+})
+
 export const metadata: Metadata = {
   title: "Tommy Wins - UI/UX Designer",
   description: "Tommy Nguyen's Portfolio Site",
@@ -75,7 +81,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`bg-darkestBlue`}>
-      <body className={`${titanOne.variable} ${inter.className} ${bitCountPropSingle.variable} 
+      <body className={`${titanOne.variable} ${inter.className} ${bitCountPropSingle.variable}  ${mplus1.variable}
                         ${racingSans.variable} ${dmSans.variable} ${titilliumWeb.variable} bg-darkestBlue`}>
         <ThemeProvider>
         <MobileProvider>

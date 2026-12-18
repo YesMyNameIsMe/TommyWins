@@ -63,8 +63,8 @@ function ProjectComponent({ link, title, img, description, newest, mockup, phone
     {/* NOT MOBILE */}
     {/*=========================== NEWEST ================================*/}
       <div className={`flex relative ${newest ? 'w-full' : ''}`}>
-        <Link href={link} className={`flex flex-row w-full bg-center bg-cover h-[320px] ${background} drop-shadow-2xl justify-between
-                         text-[clamp(2.3rem,3.4vw,3rem)] leading-tight font-black text-white ${isHovered ? '' : 'overflow-hidden'} ${isTinyMobile ? 'scale-80' : isMobile ? 'scale-90' : ''}`} 
+        <Link href={link} className={`flex flex-row w-full bg-center bg-cover rounded-2xl h-[320px] ${background} drop-shadow-2xl justify-between
+                         text-[clamp(2.3rem,3.4vw,3rem)] leading-tight mplus1 text-white ${isHovered ? '' : 'overflow-hidden'} ${isTinyMobile ? 'scale-80' : isMobile ? 'scale-90' : ''}`} 
                          style={{backgroundImage: bgImage}}
                           onMouseEnter={() => setHovered(true)}
                           onMouseLeave={() => setHovered(false)}>
@@ -76,7 +76,7 @@ function ProjectComponent({ link, title, img, description, newest, mockup, phone
               </AnimatePresence>
           </div>
           <div className="flex flex-col flex-wrap w-[40%] h-full justify-center mr-4 ml-[clamp(12px,8%,48px)]">
-              <span className="flex w-full text-start">
+              <span className="flex w-full text-start font-medium">
                 {title}
               </span>
               <div className="absolute -bottom-10 -left-10 w-[120px] h-[120px] ">

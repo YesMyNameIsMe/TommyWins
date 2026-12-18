@@ -3,7 +3,7 @@
 [data-theme="dark"] {
   --color-primary: #ffffff;
   --color-surface-contrast: #ffffff;
-  --color-surface-primary: #001D4A;
+  --color-surface-primary: #1F252B;
 }
 
 @theme {
@@ -35,6 +35,10 @@
 
 .racingSans {
   font-family: var(--font-racingSansOne);
+}
+
+.mplus1 {
+  font-family: var(--font-mplus1)
 }
 
 .titilliumWeb {
