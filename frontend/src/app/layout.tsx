@@ -10,7 +10,7 @@ import { MobileProvider } from "@/context/mobileContext";
 import { ScreenProvider } from "@/context/screenContext";
 // @ts-ignore: side-effect import of globals.css is handled by Next.js
 import "./globals.css";
-import { ThemeProvider } from "@/context/themeContext";
+import { ThemeProvider, useTheme } from "@/context/themeContext";
 import ThemeToggle from "@/components/ThemeToggle";
 import PreloadGate from "@/components/PreloadGate";
 
@@ -73,16 +73,15 @@ export const metadata: Metadata = {
   description: "Tommy Nguyen's Portfolio Site",
 };
 
-
 export default function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`bg-darkestBlue`}>
+    <html lang="en" className={`bg-surface-primary`}>
       <body className={`${titanOne.variable} ${inter.className} ${bitCountPropSingle.variable}  ${mplus1.variable}
-                        ${racingSans.variable} ${dmSans.variable} ${titilliumWeb.variable} bg-darkestBlue`}>
+                        ${racingSans.variable} ${dmSans.variable} ${titilliumWeb.variable}`}>
         <ThemeProvider>
         <MobileProvider>
         <ScreenProvider>

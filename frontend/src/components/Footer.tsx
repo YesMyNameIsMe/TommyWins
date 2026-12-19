@@ -29,8 +29,8 @@ const Footer = () => {
         <div className={`flex ${isMobile ? 'flex-col' : 'flex-row'} w-full h-full justify-center items-center`}>
           <img className='flex min-w-[400px] w-[25%]' src={theme == 'dark' ? '/assets/general/drink_dark.gif' : '/assets/general/drink.gif'}/>
           <div className='flex flex-col items-center'>
-            <div className={`flex ${isMobile ? 'flex-col gap-4' : 'flex-wrap gap-20 '} w-fit mx-10 mt-20`}>
-              <span className="flex flex-col mplus1 lowercase text-2xl text-surface-contrast gap-4">
+            <div className={`flex ${isMobile ? 'grid grid-cols-2 gap-10 justify-center text-xl' : 'flex-wrap gap-20 text-2xl'} mx-10 w-fit mt-10`}>
+              <span className="flex flex-col mplus1 lowercase text-surface-contrast gap-4">
                 <Link href={'/about#header'} >
                   <span className="underlineText">
                     ABOUT
@@ -52,7 +52,7 @@ const Footer = () => {
                   </span>
                 </Link>
               </span>
-              <span className="flex flex-col lowercase text-2xl text-2xl text-surface-contrast gap-4">
+              <span className="flex flex-col lowercase text-surface-contrast gap-4">
                 <Link href={'/nexus#header'}>
                   <span className="underlineText">
                     NEXUS
@@ -69,7 +69,7 @@ const Footer = () => {
                   </span>
                 </Link>
               </span>
-            <span className="flex flex-col lowercase text-2xl text-surface-contrast gap-4">
+            <span className="flex flex-col lowercase text-surface-contrast gap-4">
                 <a className='' target='_blank'  rel="noopener noreferrer" href="https://github.com/YesMyNameIsMe">
                   <span className="underlineText">
                     GITHUB

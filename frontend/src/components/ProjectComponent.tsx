@@ -34,7 +34,7 @@ function ProjectComponent({ link, title, img, description, newest, mockup, phone
       <Link 
             href={link} 
             className={`flex flex-col bg-center bg-cover justify-center relative w-full min-h-[200px] ${background} drop-shadow-xl p-6
-                      text-4xl font-bold text-white ${isTinyMobile ? 'scale-80' : isMobile ? 'scale-90' : ''}`} 
+                      text-4xl mplus1 font-medium text-white ${isTinyMobile ? 'scale-80' : isMobile ? 'scale-90' : ''}`} 
             onMouseEnter={() => setHovered(true)}
             onMouseLeave={() => setHovered(false)}
             style={{backgroundImage: bgImage}}>
